@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Party Investigator · Mingan Yang</title>
+<meta name="description" content="Party Investigator, a team course project: what I built, and what a minigame-driven design taught me about content and rules.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+
+<header class="site-header">
+<a class="site-name" href="index.html">Mingan Yang · Game Design Portfolio</a>
+<nav class="site-nav" aria-label="Projects">
+<a href="skywright.html">Skywright</a>
+<a href="party-investigator.html" aria-current="page">Party Investigator</a>
+<a href="menace.html">MENACE critique</a>
+</nav>
+</header>
+
+<main id="main" class="stack-lg">
+
+<section class="stack">
+<p class="kicker">Project 2 · Team course project · About ten people</p>
+<h1>Party Investigator</h1>
+<p class="lead">A top-down game about finding out what two fantasy communities like, then planning a party for each of them.</p>
+
+<dl class="facts">
+<div><dt>Project</dt><dd>Party Investigator</dd></div>
+<div><dt>Completed</dt><dd>December 2026. Team project for ECSE 390 at Case Western Reserve University, Fall 2026.</dd></div>
+<div><dt>Tools</dt><dd>Unity, C#. Team of about ten.</dd></div>
+<div class="wide"><dt>My role</dt><dd>Minigame designer and programmer. I built three of the five minigames (mushroom climbing, lockpicking and the pentagram), the system that launches a minigame from a point in the world, and the minigame menu. Early on I also prototyped a dialogue minigame that was not used, and I fixed bugs in the party-planning grid.</dd></div>
+</dl>
+
+<div class="actions">
+<a class="button primary" href="https://cwru-ecse390.itch.io/party-investigator-f26-team-1">Play on itch.io
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h7v7M13 3L4 12"></path></svg></a>
+<span class="note">The team's page. No login is needed.</span>
+</div>
+</section>
+
+<figure>
+<img src="assets/pi-title.jpg" alt="Party Investigator title art: a party planner running through confetti beside the game's logo." width="1920" height="600">
+<figcaption>Title art by the team's artists.</figcaption>
+</figure>
+
+<section class="sheet stack-lg">
+<p class="lead">You play a party planner sent out by a company. You visit two fantasy communities, a forest village and a cult, and find out what the residents like. Then you lay out a party on a grid. You are scored on how well it fits what they wanted, and the score decides the ending. The investigation runs on a time and money budget, and most of what you learn comes from dialogue and five minigames.</p>
+
+<div class="prose">
+<h2>What I built</h2>
+<p>I built three of the five minigames (mushroom climbing, lockpicking and the pentagram). I also built the system that starts a minigame from a point in the world, and the minigame menu.</p>
+<p>Early in the project I misread my own role and built a dialogue minigame, with a design document and a playable demo, while a teammate was already building the dialogue system. Mine turned the conversation itself into a small game. Each turn you pick one of three lines, and if you keep following the resident's personality, their affection rises until they give up a clue. Once we noticed the overlap my version was retired, and the dialogue system in the game is my teammate's.</p>
+<p>I also fixed some bugs in the party-planning grid.</p>
+</div>
+
+<div class="prose">
+<h2>What I learned</h2>
+<p>The first plan for this project was only talking to people to find clues, then picking answers at the end. Halfway through, our professor suggested adding a planning grid for laying out the party. At the external playtest at the end of term, that grid turned out to be one of the parts the playtesters liked best. I think that says a lot.</p>
+<p>The frame of our whole project followed the road of Final Fantasy VII Rebirth or a Ubisoft game, where a large number of minigames fills out the playtime. Ours went further, because those games at least have a main game underneath the minigames and our first plan did not. I built three minigames myself, and what I felt most when I finished was that this form only holds up when a big studio can pour in dozens of minigames that are each good enough, plus a mountain of content (and honestly, even then it does not hold up). A student team that puts together five in a semester is nowhere near enough. And in the age of AI, competing on who can pile up more one-off content was never going anywhere.</p>
+<p>If I did it again, I would argue at the very start for building one set of core rules that plays out differently every time, because that is where a small team's effort should go first. Skywright, the personal project I was making that same semester, takes that road.</p>
+</div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+<p>Party Investigator was made by Team 1 of ECSE 390, Fall 2026. Everything not listed under my role above is my teammates' work.</p>
+<div class="footer-row">
+<a href="index.html">Back to the portfolio</a>
+<a class="button" href="menace.html">Next: MENACE critique
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
